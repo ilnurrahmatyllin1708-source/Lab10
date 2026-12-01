@@ -1,0 +1,8 @@
+2026-10-15 14:23:01 [ERROR] 192.168.1.5 - Database connection failed
+2026-10-15 14:25:30 [ERROR] 192.168.1.5 - Timeout
+2026-10-15 14:28:10 [ERROR] 192.168.1.7 - Payment gateway unavailable
+2026-10-15 14:32:05 [ERROR] 192.168.1.5 - Connection reset by peer
+2026-10-15 14:34:12 [ERROR] 192.168.1.7 - Timeout
+2026-10-15 14:37:50 [ERROR] 192.168.1.5 - Database connection failed
+2026-10-15 14:41:15 [ERROR] 10.0.0.12 - Authentication failed
+2026-10-15 14:43:00 [ERROR] 999.1.1.1 - Invalid address

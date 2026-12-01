@@ -1,0 +1,22 @@
+2026-10-15 14:23:01 [ERROR] 192.168.1.5 - Database connection failed
+2026-10-15 14:24:15 [INFO] 10.0.0.12 - User login successful
+2026-10-15 14:25:30 [ERROR] 192.168.1.5 - Timeout
+2026-10-15 14:26:02 [WARNING] 172.16.0.3 - Disk usage above 80%
+2026-10-15 14:27:44 [INFO] 192.168.1.10 - GET /index.html 200
+2026-10-15 14:28:10 [ERROR] 192.168.1.7 - Payment gateway unavailable
+2026-10-15 14:29:55 [INFO] 10.0.0.12 - User logout
+2026-10-15 14:31:20 [WARNING] 192.168.1.5 - Retry limit approaching
+2026-10-15 14:32:05 [ERROR] 192.168.1.5 - Connection reset by peer
+2026-10-15 14:33:41 [INFO] 172.16.0.3 - Health check passed
+2026-10-15 14:34:12 [ERROR] 192.168.1.7 - Timeout
+2026-10-15 14:35:00 [WARNING] 10.0.0.12 - Memory usage 85%
+2026-10-15 14:36:23 [INFO] 8.8.8.8 - DNS query resolved
+2026-10-15 14:37:50 [ERROR] 192.168.1.5 - Database connection failed
+2026-10-15 14:38:11 [INFO] 192.168.1.10 - GET /about 200
+2026-10-15 14:39:02 [WARNING] 172.16.0.3 - Slow response 1200 ms
+2026-10-15 14:40:33 [INFO] 8.8.8.8 - DNS query resolved
+2026-10-15 14:41:15 [ERROR] 10.0.0.12 - Authentication failed
+this line is broken
+2026-10-15 14:42:00 [INFO] not-an-ip - Bad address
+2026-10-15 14:43:00 [ERROR] 999.1.1.1 - Invalid address
+2026-10-15 14:44:20 [INFO] 192.168.1.10 - GET /contact 200
